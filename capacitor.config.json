@@ -1,0 +1,11 @@
+{
+  "appId": "org.uwccompass.app",
+  "appName": "UWC Compass",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#091124"
+  }
+}

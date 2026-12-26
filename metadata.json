@@ -1,0 +1,6 @@
+{
+  "name": "UWC Compass",
+  "description": "Multilingual super-app (Arabic, English, French, Spanish, Hindi, Chinese) for United World Colleges: all 199 countries & eligibility, 18 colleges comparator with exterior & interior campus views, scholarship estimator, 48h news hub, interview & essay simulator, readiness checklist, and AI mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
